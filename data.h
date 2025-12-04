@@ -5,7 +5,7 @@
 
 using namespace std;
 
-class Database {
+class InMemoryDB {
 private:
     unordered_map<string, int> db;          
     unordered_map<string, int> pendingChanges; 
